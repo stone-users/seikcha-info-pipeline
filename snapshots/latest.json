@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T21:59:12+08:00",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T15:00:09+08:00",
   "pipeline_version": "1.0",
   "corridors": {
     "A": {
@@ -65,7 +65,7 @@
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=17.34,16.89,16.53,17.28,16.72,16.92,16.63,16.87&longitude=96.48,97.63,98.79,97.03,98.51,97.37,96.28,96.2&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 高加力 累积降雨 0.1mm → 好（沿线8城取最大）"
+        "note": "未来72h沿线最不利点 高加力 累积降雨 0.3mm → 好（沿线8城取最大）"
       },
       {
         "source": "Open-Meteo",
@@ -75,12 +75,12 @@
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=23.05,22.6,22.94,21.98,23.99&longitude=98.1,97.03,97.75,96.08,97.75&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 木姐 累积降雨 0.1mm → 好（沿线5城取最大）"
+        "note": "未来72h沿线最不利点 木姐 累积降雨 0.2mm → 好（沿线5城取最大）"
       },
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=24.05,24.14,21.98,25.38,22.57,22.85&longitude=96.05,96.35,96.08,97.4,95.99,95.62&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 密支那 累积降雨 0.6mm → 好（沿线6城取最大）"
+        "note": "未来72h沿线最不利点 密支那 累积降雨 0.7mm → 好（沿线6城取最大）"
       },
       {
         "source": "Open-Meteo",
@@ -90,7 +90,7 @@
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=14.09,16.48,12.44,16.87&longitude=98.2,97.63,98.6,96.2&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 丹老 累积降雨 4.9mm → 好（沿线4城取最大）"
+        "note": "未来72h沿线最不利点 丹老 累积降雨 8.8mm → 好（沿线4城取最大）"
       },
       {
         "source": "Open-Meteo",
@@ -100,7 +100,7 @@
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=24.26,24.32,25.38&longitude=96.94,97.42,97.4&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 密支那 累积降雨 0.6mm → 好（沿线3城取最大）"
+        "note": "未来72h沿线最不利点 密支那 累积降雨 0.7mm → 好（沿线3城取最大）"
       }
     ],
     "fr03": [
