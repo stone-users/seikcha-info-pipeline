@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T14:56:19+08:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T14:49:24+08:00",
   "pipeline_version": "1.0",
   "corridors": {
     "A": {
@@ -124,7 +124,7 @@
       {
         "source": "GDELT",
         "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=timelinevol",
-        "note": "走廊B 近7日覆盖和=0.0000 ÷ 基线折算7日=0.0031 → r=0.00 → ct04=0（媒体覆盖代理口径）。query=(\"Naypyidaw\" OR \"Meiktila\" OR \"Mandalay\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
+        "note": "走廊B 近7日覆盖和=0.0000 ÷ 基线折算7日=0.0028 → r=0.00 → ct04=0（媒体覆盖代理口径）。query=(\"Naypyidaw\" OR \"Meiktila\" OR \"Mandalay\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
       },
       {
         "source": "GDELT",
