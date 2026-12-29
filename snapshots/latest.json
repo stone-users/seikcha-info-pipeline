@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T15:43:02+08:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T16:01:32+08:00",
   "pipeline_version": "1.0",
   "corridors": {
     "A": {
@@ -134,44 +134,9 @@
     ],
     "ct05": [
       {
-        "source": "Google News RSS",
+        "source": "GDELT+RSS",
         "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊A 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
-      },
-      {
-        "source": "Google News RSS",
-        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊B 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
-      },
-      {
-        "source": "Google News RSS",
-        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊C 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
-      },
-      {
-        "source": "Google News RSS",
-        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊D 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
-      },
-      {
-        "source": "Google News RSS",
-        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊E 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
-      },
-      {
-        "source": "Google News RSS",
-        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊F 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
-      },
-      {
-        "source": "Google News RSS",
-        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊G 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
-      },
-      {
-        "source": "Google News RSS",
-        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊H 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+        "note": "走廊基础设施新闻双源（GDELT/RSS）均抓取失败 → ct05 全走廊落基准档 '常规'"
       }
     ],
     "ct06": [
