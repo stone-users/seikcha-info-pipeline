@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T16:01:32+08:00",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T15:33:53+08:00",
   "pipeline_version": "1.0",
   "corridors": {
     "A": {
@@ -90,7 +90,7 @@
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=14.09,16.48,12.44,16.87&longitude=98.2,97.63,98.6,96.2&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 土瓦 累积降雨 0.0mm → 好（沿线4城取最大）"
+        "note": "未来72h沿线最不利点 土瓦 累积降雨 0.1mm → 好（沿线4城取最大）"
       },
       {
         "source": "Open-Meteo",
@@ -119,7 +119,7 @@
       {
         "source": "GDELT",
         "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=timelinevol",
-        "note": "走廊A 近7日覆盖和=0.0000 ÷ 基线折算7日=0.0009 → r=0.00 → ct04=0（媒体覆盖代理口径）。query=(\"Myawaddy\" OR \"Kawkareik\" OR \"Hpa-an\" OR \"Thaton\" OR \"Kyaikto\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
+        "note": "走廊A 近7日覆盖和=0.0006 ÷ 基线折算7日=0.0009 → r=0.66 → ct04=0（媒体覆盖代理口径）。query=(\"Myawaddy\" OR \"Kawkareik\" OR \"Hpa-an\" OR \"Thaton\" OR \"Kyaikto\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
       },
       {
         "source": "GDELT",
@@ -134,9 +134,44 @@
     ],
     "ct05": [
       {
-        "source": "GDELT+RSS",
+        "source": "Google News RSS",
         "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
-        "note": "走廊基础设施新闻双源（GDELT/RSS）均抓取失败 → ct05 全走廊落基准档 '常规'"
+        "note": "走廊A 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+      },
+      {
+        "source": "Google News RSS",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
+        "note": "走廊B 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+      },
+      {
+        "source": "Google News RSS",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
+        "note": "走廊C 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+      },
+      {
+        "source": "Google News RSS",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
+        "note": "走廊D 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+      },
+      {
+        "source": "Google News RSS",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
+        "note": "走廊E 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+      },
+      {
+        "source": "Google News RSS",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
+        "note": "走廊F 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+      },
+      {
+        "source": "Google News RSS",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
+        "note": "走廊G 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
+      },
+      {
+        "source": "Google News RSS",
+        "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=artlist",
+        "note": "走廊H 72h：毁阻信源0 遇袭信源0 → 常规。无报道"
       }
     ],
     "ct06": [
