@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-31",
-  "generated_at": "2026-12-31T15:40:11+08:00",
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T16:02:07+08:00",
   "pipeline_version": "1.0",
   "corridors": {
     "A": {
@@ -75,7 +75,7 @@
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=23.05,22.6,22.94,21.98,23.99&longitude=98.1,97.03,97.75,96.08,97.75&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 贵慨 累积降雨 0.0mm → 好（沿线5城取最大）"
+        "note": "未来72h沿线最不利点 腊戌 累积降雨 0.2mm → 好（沿线5城取最大）"
       },
       {
         "source": "Open-Meteo",
@@ -90,7 +90,7 @@
       {
         "source": "Open-Meteo",
         "url": "https://api.open-meteo.com/v1/forecast?latitude=14.09,16.48,12.44,16.87&longitude=98.2,97.63,98.6,96.2&hourly=precipitation&forecast_days=3&forecast_hours=72&timezone=Asia%2FYangon",
-        "note": "未来72h沿线最不利点 土瓦 累积降雨 0.0mm → 好（沿线4城取最大）"
+        "note": "未来72h沿线最不利点 丹老 累积降雨 0.1mm → 好（沿线4城取最大）"
       },
       {
         "source": "Open-Meteo",
@@ -119,12 +119,12 @@
       {
         "source": "GDELT",
         "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=timelinevol",
-        "note": "走廊A 近7日覆盖和=0.0006 ÷ 基线折算7日=0.0006 → r=1.00 → ct04=1（媒体覆盖代理口径）。query=(\"Myawaddy\" OR \"Kawkareik\" OR \"Hpa-an\" OR \"Thaton\" OR \"Kyaikto\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
+        "note": "走廊A 近7日覆盖和=0.0006 ÷ 基线折算7日=0.0006 → r=1.01 → ct04=1（媒体覆盖代理口径）。query=(\"Myawaddy\" OR \"Kawkareik\" OR \"Hpa-an\" OR \"Thaton\" OR \"Kyaikto\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
       },
       {
         "source": "GDELT",
         "url": "https://api.gdeltproject.org/api/v2/doc/doc?mode=timelinevol",
-        "note": "走廊B 近7日覆盖和=0.0012 ÷ 基线折算7日=0.0021 → r=0.58 → ct04=0（媒体覆盖代理口径）。query=(\"Naypyidaw\" OR \"Meiktila\" OR \"Mandalay\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
+        "note": "走廊B 近7日覆盖和=0.0012 ÷ 基线折算7日=0.0020 → r=0.59 → ct04=0（媒体覆盖代理口径）。query=(\"Naypyidaw\" OR \"Meiktila\" OR \"Mandalay\") (clash OR airstrike OR shelling OR ambush OR artillery OR offensive) sourcelang:eng"
       },
       {
         "source": "GDELT",
